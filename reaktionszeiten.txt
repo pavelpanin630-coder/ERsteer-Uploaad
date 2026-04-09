@@ -1,0 +1,10 @@
+2026-03-15 12:26:42 - Reaktionszeit: 0.405s | Status: Durchschnittlich
+2026-03-18 20:20:56 - Reaktionszeit: 0.326s | Status: Durchschnittlich
+2026-03-18 20:21:44 - Reaktionszeit: 0.438s | Status: Durchschnittlich
+2026-03-18 20:24:10 - Reaktionszeit: 0.287s | Status: Beast-Modus
+2026-03-18 20:47:34 - Reaktionszeit: 0.47s | Status: Durchschnittlich
+2026-03-20 14:18:37 - Reaktionszeit: 0.376s | Status: Durchschnittlich
+[2026-03-21 13:14:07] 0.3232 - Beast-Modus
+2026-03-21 13:16:12 0.326 - Beast-Modus
+2026-03-22 13:31:23 0.288 - Beast-Modus
+2026-03-22 13:37:47 0.381 - Beast-Modus
