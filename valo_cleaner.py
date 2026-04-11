@@ -2,6 +2,7 @@ import subprocess
 import os
 import psutil
 import time
+import json
 
 GRUEN = "\033[92m"
 ROT = "\033[91m"
@@ -24,10 +25,13 @@ def beende_programm(name):
                    stderr=subprocess.DEVNULL)
     print(f"[OK] Check für: {name}")
 
-boese_programme = [
-    "msedge.exe", 
-    "discord.exe", 
-]
+with open('config.json', 'r', encoding='utf-8') as f:
+    daten = json.load(f)
+boese_programme = daten["boese_programme"]
+valo_pfad = daten["valo_pfad"]
+valo_params = daten["valo_parameter"]
+
+befehl = f'start ""  "{valo_pfad}" {valo_params}'
 
 print("=== VALORANT PERFORMANCE BOOSTER ===")
 print("Räume RAM auf...")
@@ -49,7 +53,6 @@ dauer = endzeit - startzeit
 print(f"{BLAU}Optimierung fertig in {dauer:.2f} Sekunden{ENDE}")
 print("=====================================")
 
-befehl = r'start "" "C:\Riot Games\Riot Client\RiotClientServices.exe" --launch-product=valorant --launch-patchline=live'
 ingabe = input(f"{GELB}Drücke Enter, um VALORANT zu starten...{ENDE}")
 if ingabe.strip() == "":
     print(f"{GELB}Übermittele Startbefehl an Windows...{ENDE}")

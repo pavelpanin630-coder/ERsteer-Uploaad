@@ -1,0 +1,8 @@
+{
+    "boese_programme": [
+        "msedge.exe",
+        "discord.exe"
+    ],
+    "valo_pfad": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe",
+    "valo_parameter": "--launch-product=valorant --launch-patchline=live"
+}
