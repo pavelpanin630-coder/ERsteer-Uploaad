@@ -1,0 +1,52 @@
+[
+    {
+        "wort": "Algorithmus",
+        "artikel": "der",
+        "bedeutung": "eine eindeutige handlungsanweisung zur lösung eines problems oder einer aufgabe"
+    },
+    {
+        "wort": "Datenbank",
+        "artikel": "die",
+        "bedeutung": "ein system zur elektronischen verwaltung von datenbeständen"
+    },
+    {
+        "wort": "Schnittstelle",
+        "artikel": "die",
+        "bedeutung": "der teil eines systems, der der kommunikation mit anderen systemen dient"
+    },
+    {
+        "wort": "Anwendung",
+        "artikel": "die",
+        "bedeutung": "ein computerprogramm, das eine nützliche funktion für den benutzer erfüllt"
+    },
+    {
+        "wort": "Server",
+        "artikel": "der",
+        "bedeutung": "ein zentraler computer in einem netzwerk, der daten oder dienste für andere bereitstellt"
+    },
+    {
+        "wort": "Speicher",
+        "artikel": "der",
+        "bedeutung": "das medium, auf dem daten dauerhaft oder vorübergehend abgelegt werden"
+    },
+    {
+        "wort": "Verschlüsselung",
+        "artikel": "die",
+        "bedeutung": "die umwandlung von daten in eine unleserliche form, um sie vor unbefugtem zugriff zu schützen"
+    },
+    {
+        "wort": "Benutzerfläche",
+        "artikel": "die",
+        "bedeutung": "das, was man auf dem bildschirm sieht und bedienen kann"
+    },
+    {
+        "wort": "Fehlermeldung",
+        "artikel": "die",
+        "bedeutung": "ein hinweis des systems, dass ein prozess nicht wie geplant ausgeführt werden konnte"
+    },
+    {
+        "wort": "Netzwerk",
+        "artikel": "das",
+        "bedeutung": "eine verbindung von mehreren computern zum zweck des datenaustauschs"
+    }
+]

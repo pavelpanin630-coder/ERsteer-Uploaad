@@ -24,9 +24,41 @@ def beende_programm(name):
                    stdout=subprocess.DEVNULL, 
                    stderr=subprocess.DEVNULL)
     print(f"[OK] Check für: {name}")
-
-with open('config.json', 'r', encoding='utf-8') as f:
-    daten = json.load(f)
+def verwalte_programme():
+    print(f"\n{BLAU}--- Programm-Verwaltung ---{ENDE}")
+    print(f"Aktuelle Liste: {daten['boese_programme']}")
+    aktion = input("Willst du ein Programm (a)ddieren oder (r)emoven? (Oder Enter zum Überspringen): ").lower()
+    
+    if aktion == 'a':
+        neu = input("Name des Programms (z.B. spotify.exe): ").strip()
+        daten["boese_programme"].append(neu)
+        with open('config.json', 'w', encoding='utf-8') as f:
+            json.dump(daten, f, indent=4)
+        print(f"{GRUEN}{neu} hinzugefügt!{ENDE}")
+        
+    elif aktion == 'r':
+        raus = input("Welches Programm entfernen?: ").strip()
+        if raus in daten["boese_programme"]:
+            daten["boese_programme"].remove(raus)
+            with open('config.json', 'w', encoding='utf-8') as f:
+                json.dump(daten, f, indent=4)
+            print(f"{ROT}{raus} entfernt!{ENDE}")
+try:
+    with open('config.json', 'r', encoding='utf-8') as f:
+        daten = json.load(f)
+except FileNotFoundError:
+    print(f"{ROT}Fehler!: config.json nicht gefunden! Erstelle eine neue Datei...{ENDE}")
+    standard_daten = {
+        "boese_programme": ["msedge.exe", "discord.exe"],
+        "valo_pfad": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe",
+        "valo_parameter": "--launch-product=valorant --launch-patchline=live"
+    }
+    with open('config.json', 'w', encoding='utf-8') as f:
+        json.dump(standard_daten, f, indent=4)
+    daten = standard_daten
+except json.JSONDecodeError:
+    print(f"{ROT}Fehler!: config.json ist kaputt!{ENDE}")
+    exit()
 boese_programme = daten["boese_programme"]
 valo_pfad = daten["valo_pfad"]
 valo_params = daten["valo_parameter"]
